@@ -4,7 +4,16 @@
 
 ## Variants
 
-Arch, CachyOS, Debian, Fedora, GNOME, KDE, Linux Mint, Plasma, SUSE, and Ubuntu.
+- Arch
+- CachyOS
+- Debian
+- Fedora
+- GNOME
+- KDE
+- Linux Mint
+- Plasma
+- SUSE
+- Ubuntu
 
 ## Formats
 
