@@ -20,6 +20,8 @@
 - Plasma
 - SUSE
 - Ubuntu
+- Kali Linux
+- DMS
 
 ## Formats
 
