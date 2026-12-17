@@ -22,6 +22,7 @@
 - Ubuntu
 - Kali Linux
 - DMS
+- EndeavourOS
 
 ## Formats
 
